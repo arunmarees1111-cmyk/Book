@@ -50,7 +50,7 @@ h1 { font-size: clamp(3.3rem, 9vw, 7.8rem); line-height: .9; letter-spacing: .04
   position: absolute; inset: 0;
   background: radial-gradient(ellipse at 50% 56%, rgba(128,82,35,.18), transparent 58%),
   linear-gradient(90deg, rgba(10,8,6,.86), rgba(18,13,9,.48), rgba(10,8,6,.86)),
-  url("images/entrance-bg.jpg") center/cover no-repeat;
+   center/cover no-repeat;
   filter: saturate(.65);
 }
 .gate-content { position: relative; max-width: 620px; }

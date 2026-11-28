@@ -1,50 +1,50 @@
 /* MY DEAR — customize the code, memory text, and media paths below. */
-const SECRET_CODE = "12345678"; // Change this to your chosen 8-digit code.
-const CODE_HINT = "A date worth remembering.";
+const SECRET_CODE = "29112024"; // Change this to your chosen 8-digit code.
+const CODE_HINT = "Its a DATE.";
 
 const memories = [
   {
     title: "The Beginning",
-    eyebrow: "MEMORY 01",
-    paragraph: "Replace this with the story of how everything began. Keep it honest, personal, and written in your own words.",
+    eyebrow: "OUR FIRST MEETING",
+    paragraph: "We met through Snapchat, and I never expected a simple meeting to become something so meaningful. I had never truly trusted anyone before, always keeping a little distance from everyone. But somehow, with you, it felt different. For the first time, I felt safe around someone, without having to hide behind my walls or pretend to be someone else. I didn't know it then, but this was the beginning of a story that would become a part of me.",
     caption: "The moment our story began",
-    photo: "images/memory-01.jpg",
-    video: "videos/memory-01.mp4",
+    photo: "SNAPCHAT.jpg",
+    video: "VIDEO-1.mp4",
     layout: "layout-editorial"
   },
   {
     title: "Little Moments",
-    eyebrow: "MEMORY 02",
-    paragraph: "Write about the small moments that became important—the conversations, the laughter, and the things that might seem ordinary to everyone else.",
+    eyebrow: "OUR DAILY ROUTINE",
+    paragraph: "We fought more times than I can count, and sometimes you forgot the little things that stayed in my mind for days. Maybe what mattered deeply to me didn't always mean the same to you, and there were moments I wished you could remember the way I did. But even through our misunderstandings, I never stopped believing in you. I believed in your words, in us, and in the bond we shared. Not every moment was perfect, but even our imperfect moments became part of our story.",
     caption: "Little things, kept forever",
-    photo: "images/memory-02.jpg",
-    video: "videos/memory-02.mp4",
+    photo: "PHOTO-2.jpg",
+    video: "VIDEO-2.mp4",
     layout: "layout-journal"
   },
   {
     title: "Along the Way",
-    eyebrow: "MEMORY 03",
-    paragraph: "Add a memory from somewhere along the journey. This page is yours to shape, with one photograph, one moving moment, and the words that belong beside them.",
+    eyebrow: "MY WISH",
+    paragraph: "Along the way, all I ever wanted was to have you by my side. I wished we could keep sharing our days, our little talks, our silly fights, and all the moments that made us us. But deep down, I knew we couldn't be together forever, no matter how much I wished otherwise. Still, somewhere inside me, a tiny 0.01% of hope remains — a hope that life might surprise us someday, that our paths might cross again, and that for one more moment, everything would feel familiar. Maybe it's just a hope, but a part of me still holds on to it.",
     caption: "A moment along the way",
-    photo: "images/memory-03.jpg",
-    video: "videos/memory-03.mp4",
+    photo: "PHOTO-3.jpg",
+    video: "VIDEO-3.mp4",
     layout: "layout-film"
   },
   {
-    title: "Still Here in the Pages",
-    eyebrow: "MEMORY 04",
-    paragraph: "Write the final memory for this collection. The next page will be the letter-only ending.",
+    title: "Still Here for you",
+    eyebrow: "MY HEART",
+    paragraph: "Even after all this time, there are parts of my heart that still remember you in ways I can't explain. I never looked for someone else to replace what we shared, nor did I ever think of our story as something that could simply be erased. You became a part of so many of my thoughts, so many little moments, that even silence sometimes reminds me of you. I don't know what tomorrow holds, or where life will take me, but what we shared will always have a place in my story. Some memories don't disappear; they quietly stay within us, changing the way we see the world forever.",
     caption: "Preserved through time",
-    photo: "images/memory-04.jpg",
-    video: "videos/memory-04.mp4",
+    photo: "PHOTO-4.jpg",
+    video: "VIDEO-4.mp4",
     layout: "layout-editorial"
   }
 ];
 
 const finalLetter = [
-  "Two years of memories, little moments, and a story that became a part of my life.",
-  "Some things don't need a photograph to be remembered. Some words don't need to be spoken to be felt.",
-  "And some memories will always have a place between these pages."
+  "You never knew how much the smallest things you did could mean to me. A simple message from you could turn an ordinary day into something I wanted to remember, and your words often stayed in my mind long after our conversations ended. You never knew how many times I reread our chats, how carefully I remembered the little things you told me, or how much I wished you would share even the most meaningless parts of your day with me. I never needed you to do something extraordinary. I just wanted to be a part of your ordinary life. Maybe I never found the right words to explain it, or maybe some feelings were simply too deep to be noticed.",
+  "I know you will forget this day too . I know. Maybe, right now, I'm the one who wants this relationship more. I guess… I don't even know anymore. I just know that despite all my confusion, all my fears, and all the things I cannot explain, I still don't want you to go away from me.",
+  
 ];
 
 const toastMessages = [
@@ -144,17 +144,6 @@ function buildKeypad() {
   });
 }
 
-document.getElementById("clearCode").addEventListener("click", () => {
-  enteredCode = "";
-  updateDots();
-  codeFeedback.textContent = "";
-});
-document.getElementById("backspaceCode").addEventListener("click", () => {
-  enteredCode = enteredCode.slice(0, -1);
-  updateDots();
-  codeFeedback.textContent = "";
-});
-document.getElementById("submitCode").addEventListener("click", checkCode);
 
 function checkCode() {
   if (enteredCode.length !== 8) {
@@ -165,7 +154,7 @@ function checkCode() {
     codeFeedback.textContent = "";
     showScene("welcome");
   } else {
-    codeFeedback.textContent = "That isn't the code. Try again.";
+    codeFeedback.textContent = "Did you forget the code. Try again.";
     const card = document.querySelector(".code-card");
     card.classList.remove("shake");
     void card.offsetWidth;
